@@ -1,0 +1,37 @@
+Easy tasks
+
+dataset.py – Loads English and Bangla lyrics CSV files, cleans text, and builds TF-IDF feature vectors.
+
+audio_features.py – Extracts MFCC mean features from audio files and saves them as a CSV.
+
+make_mfcc_npy.py – Extracts full MFCC matrices (40×128) from audio and stores them in a NumPy .npy file.
+
+baseline_pca_kmeans.py – Implements the baseline method using TF-IDF → PCA → K-Means for comparison.
+
+
+Medium tasks
+
+vae.py – Defines the fully connected Variational Autoencoder (VAE) architecture for lyrics.
+
+train_vae.py – Trains the lyrics VAE using TF-IDF features and saves the trained model.
+
+extract_latent.py – Extracts latent vectors from the trained lyrics VAE and saves them to CSV.
+
+audio_fc_vae.py – Defines the fully connected Beta-VAE architecture for audio MFCC features.
+
+train_audio_vae.py – Trains the audio Beta-VAE and saves the trained model.
+
+clustering.py – Applies K-Means, Spectral, Agglomerative, and DBSCAN clustering on latent features.
+
+evaluation.py – Computes clustering metrics including Silhouette, Davies-Bouldin, ARI, NMI, and purity.
+
+pca_tsne_visualize.py – Generates PCA and t-SNE visualizations of latent spaces.
+
+
+Hard tasks
+
+build_hybrid_latent.py – Combines lyrics latent vectors and audio latent vectors into a hybrid latent space.
+
+audio_conv_vae.py – Defines a convolutional VAE for audio, exploring richer representations.
+
+baseline_pca_kmeans.py – Also counts here conceptually, as it enables method comparison and analysis against learned latent spaces.
